@@ -1,0 +1,291 @@
+body
+{
+    background-color: #1b1b1b;
+}
+
+header
+{
+    background-color: #2b2b2b;
+    border-radius: 2.5em;
+}
+
+header nav ul li
+{
+    display: inline-block;
+    margin: 1%;
+}
+img
+{
+    width: 100%;
+    border-radius: 0.8em;
+}
+
+h1
+{
+    font-size: 5em;
+    font-weight: bold;
+    color: #ffd000;
+    text-decoration: underline;
+    margin: 1% 0;
+    text-align: center;
+}
+
+h2
+{
+    font-size: 3.5em;
+    font-weight: normal;
+    color: #ffe46a;
+    text-align: center;
+}
+section div h1
+{
+    text-align: left;
+}
+section div h2
+{
+    text-align: left;
+}
+section div a
+{
+    text-align: left;
+}
+a
+{
+    color: #ffeea3;
+    font-size: 2.5em;
+}
+
+section
+{
+    background-color: #2b2b2b;
+    padding: 1.5%;
+    margin: 1.5%;
+    border-radius: 2.5em;
+    border: 1.5em solid #ffd000;
+    margin-left: 3.5%;
+    margin-right: 3.5%;
+}
+
+div
+{
+    background-color: #333333;
+    padding: 1.5%;
+    margin: 1.5%;
+    border-radius: 2.5em;
+    border: 1em solid #ffe46a;
+    margin-left: 3.5%;
+    margin-right: 3.5%;
+}
+
+section div img
+{
+    width: 70%;
+    border-radius: 0.8em;
+}
+
+footer img
+{
+    width: 10%;
+    border-radius: 10em;
+}
+
+.Otoño
+{
+    border: 1.5em solid #ff6600;
+}
+
+.Otoño h2
+{
+    color: #ff6600;
+    text-decoration: underline;
+}
+
+.Otoño img
+{
+    width: 50%;
+    margin-left: 25%;
+    margin-right: 25%;
+    border-radius: 0.8em;
+}
+
+.Capcom
+{
+    border: 1.5em solid #0d4da3;
+}
+
+.Capcom h2
+{
+    color: #0d4da3;
+    text-decoration: underline;
+}
+
+.Capcom img
+{
+    width: 50%;
+    margin-left: 25%;
+    margin-right: 25%;
+    border-radius: 0.8em;
+}
+
+.Bethesda
+{
+    border: 1.5em solid #ffffff;
+}
+
+.Bethesda h2
+{
+    color: #ffffff;
+    text-decoration: underline;
+}
+
+.Bethesda img
+{
+    width: 50%;
+    margin-left: 25%;
+    margin-right: 25%;
+    border-radius: 0.8em;
+}
+
+h3
+{
+    color: #fff2b9;
+    text-align: center;
+}
+
+form
+{
+    color: #ffe46a;
+}
+
+button
+{
+    background-color: #ffdd44;
+    border-radius: 5em;
+    padding: 1em;
+    display: inline-block;
+    margin-left:33%;
+    margin-right:33%;
+    width:30%;
+}
+button a
+{
+    color: #000000;
+    margin-left: 0%;
+    margin-right: 0%;
+}
+
+.JuegosCriticados h2
+{
+    color: #ff0000;
+    text-decoration: underline;
+    font-weight: bold;
+    font-size: 3em;
+}
+
+.JuegosCriticados
+{
+    background-color: #550000;
+    padding: 0.8%;
+    margin: 0.8%;
+    border-radius: 2.5em;
+    border: 1.5em solid #ff0000;
+    width: 43%;
+    height: auto;
+}
+
+.JuegosCriticados ul li a
+{
+    color: #f74444;
+    font-size: 2em;
+}
+
+.JuegosCriticados img
+{
+    width: 20%;
+    border-radius: 0.8em;
+    margin-left:0%;
+    margin-right:0%;
+}
+
+.JuegosPrestigiosos h2
+{
+    color: #00ff15;
+    text-decoration: underline;
+    font-weight: bold;
+    font-size: 3em;
+}
+
+.JuegosPrestigiosos
+{
+    background-color: #004e07;
+    padding: 0.8%;
+    margin: 0.8%;
+    border-radius: 2.5em;
+    border: 1.5em solid #00ff15;
+    width: 43%;
+    height: auto;
+    float: right;
+}
+
+.JuegosCriticados button a
+{
+    font-size: 2em;
+}
+.JuegosCriticados button
+{
+    width:auto;
+    margin-left:0%;
+    margin-right:0%;
+}
+.JuegosPrestigiosos button
+{
+    width:auto;
+    margin-left:0%;
+    margin-right:0%;
+}
+.JuegosPrestigiosos button a
+{
+    font-size: 2em;
+}
+.JuegosPrestigiosos ul li a
+{
+    color: #8aff93;
+    font-size: 2em;
+}
+
+.JuegosPrestigiosos img
+{
+    width: 20%;
+    border-radius: 0.8em;
+    margin-left:0%;
+    margin-right:0%;
+}
+
+footer
+{
+    background-color: #2b2b2b;
+    border-radius: 2.5em;
+}
+
+footer a
+{
+    padding: 0.5%;
+    margin: 0.5%;
+}
+
+footer h3
+{
+    padding: 0.5%;
+    margin: 0.5%;
+}
+
+.JuegosLista
+{
+    list-style: none;
+}
+article
+{
+    width:50%;
+    margin-left:42%;
+    margin-right:42%;
+}
