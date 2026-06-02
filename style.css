@@ -82,11 +82,18 @@ section div img
     width: 70%;
     border-radius: 0.8em;
 }
-
+section div img:hover
+{
+    box-shadow: 0.1em 0.5em 0.7em #fff2b9;
+}
 footer img
 {
-    width: 10%;
+    width: 8%;
     border-radius: 10em;
+}
+footer img:hover
+{
+    box-shadow: 0em 0.1em 0.3em #ffffff;  
 }
 
 .Otoño
@@ -98,6 +105,7 @@ footer img
 {
     color: #ff6600;
     text-decoration: underline;
+    text-align: center;
 }
 
 .Otoño img
@@ -107,16 +115,24 @@ footer img
     margin-right: 25%;
     border-radius: 0.8em;
 }
-
+.Otoño img:hover
+{
+    box-shadow: 0em 0.3em 0.3em #ff6600;  
+}
 .Capcom
 {
     border: 1.5em solid #0d4da3;
+}
+.Capcom img:hover
+{
+    box-shadow: 0em 0.3em 0.3em #0d4da3;  
 }
 
 .Capcom h2
 {
     color: #0d4da3;
     text-decoration: underline;
+    text-align: center;
 }
 
 .Capcom img
@@ -136,6 +152,7 @@ footer img
 {
     color: #ffffff;
     text-decoration: underline;
+    text-align: center;
 }
 
 .Bethesda img
@@ -145,7 +162,10 @@ footer img
     margin-right: 25%;
     border-radius: 0.8em;
 }
-
+.Bethesda img:hover
+{
+    box-shadow: 0em 0.3em 0.3em #ffffff; 
+}
 h3
 {
     color: #fff2b9;
@@ -172,6 +192,7 @@ button a
     color: #000000;
     margin-left: 0%;
     margin-right: 0%;
+    font-size: 2em;
 }
 
 .JuegosCriticados h2
@@ -266,7 +287,30 @@ footer
     background-color: #2b2b2b;
     border-radius: 2.5em;
 }
-
+button:hover
+{
+    background-color: #fff2b9;
+    box-shadow: 0.1em 0.5em 0.7em #ffdd44;
+    
+}
+.JuegosCriticados button:hover
+{
+    background-color: #fff2b9;
+    box-shadow: 0.1em 0.5em 0.7em #ff0000;  
+}
+.JuegosPrestigiosos button:hover
+{
+    background-color: #fff2b9;
+    box-shadow: 0.1em 0.5em 0.7em #00ff15;  
+}
+.JuegosCriticados img:hover
+{
+    box-shadow: 0.1em 0.5em 0.7em #ff0000;  
+}
+.JuegosPrestigiosos img:hover
+{
+    box-shadow: 0.1em 0.5em 0.7em #00ff15;  
+}
 footer a
 {
     padding: 0.5%;
@@ -288,4 +332,14 @@ article
     width:50%;
     margin-left:42%;
     margin-right:42%;
+}
+li:first-child
+{
+    font-weight: bold;
+    font-size:  1.5em;
+}
+li:last-child
+{
+    font-size:  0.5em;
+    width:40%
 }
